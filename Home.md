@@ -5,8 +5,8 @@ Please support this wiki, by adding informations and links to the different tele
 
 | Telemetry protocol   |      Hardware      |  Remarks |
 |----------|:-------------:|------:|
-| [[Graupner HoTT V4|HoTT_V4]] |  1 wire serial | N/A |
-| [[Jeti Duplex (EX)|Jeti_Duplex_EX]] |    ?   |   N/A |
+| [[Graupner HoTT V4|HoTT_V4]] | USART in a half-duplex model | N/A |
+| [[Jeti Duplex (EX)|Jeti_Duplex_EX]] | USART in a half-duplex mode   |   N/A |
 | [[Futaba FASSTest S.BUS2|Futaba_SBUS2]] | ? | N/A |
 | [[JR DMSS|JR_DMSS]] | ? | N/A |
 | [[Multiplex M-Link |M-Link]] | ? | N/A |
