@@ -1,6 +1,15 @@
 Welcome to the RC Telemetry wiki!
 
-This will be a collection of different RC Telemetry system, which try to anaylse the protocols.
+This will be a collection of different RC Telemetry system, which try to analyse the protocols.
+Please support this wiki, by adding informations and links to the different telemetry protocols. This should help people to develop custom devices, which interact with telemetry RC radios. 
 
-* [[Graupner HoTT V4|HoTT_V4]]
-
+| Telemetry protocol   |      Hardware      |  Remarks |
+|----------|:-------------:|------:|
+| [[Graupner HoTT V4|HoTT_V4]] |  1 wire serial | N/A |
+| [[Jeti Duplex (EX)|Jeti_Duplex_EX]] |    ?   |   N/A |
+| [[Futaba FASSTest S.BUS2|Futaba_SBUS2]] | ? | N/A |
+| [[JR DMSS|JR_DMSS]] | ? | N/A |
+| [[Multiplex M-Link |M-Link]] | ? | N/A |
+| [[Frsky D-PORT|FrSky_D-Port]] | ? | N/A |
+| [[Frsky S-PORT|FrSky_S-Port]] | ? | N/A |
+| [[Hitec Telemetry|Hitec]] | I²C | N/A |
