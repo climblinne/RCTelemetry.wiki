@@ -13,3 +13,4 @@ Please support this wiki, by adding informations and links to the different tele
 | [[Frsky D-PORT|FrSky_D-Port]] | ? | N/A |
 | [[Frsky S-PORT|FrSky_S-Port]] | ? | N/A |
 | [[Hitec Telemetry|Hitec]] | I²C | N/A |
+| [[Spektrum Telemetry|Spektrum]] | ? | N/A |
